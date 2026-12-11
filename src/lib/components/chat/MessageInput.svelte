@@ -2231,7 +2231,7 @@
 								? 'focus-within:outline focus-within:outline-2 focus-within:-outline-offset-2 focus-within:outline-blue-500 [&_.ProseMirror:focus-visible]:outline-none!'
 								: ''} {disabled && !isActive
 								? 'opacity-60'
-								: ''} transition px-0.5 bg-base-0/80 dark:bg-[color-mix(in_oklab,var(--color-base-850)_55%,var(--color-base-900))]/90 backdrop-blur-md dark:text-base-100"
+								: ''} transition px-0.5 bg-base-0/80 dark:bg-[color-mix(in_oklab,var(--color-base-850)_55%,var(--color-base-900))]/90 backdrop-blur-md dark:text-base-100 graphify-composer"
 							dir={$settings?.chatDirection === 'auto' ? undefined : $settings?.chatDirection}
 						>
 							{#if atSelectedModel !== undefined}
