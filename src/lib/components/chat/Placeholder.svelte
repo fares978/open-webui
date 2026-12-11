@@ -285,71 +285,11 @@
         rounded-full bg-white/50 blur-md"
     ></div>
 </div>
-				{#if showGreeting}
-					<h2 class="px-5 max-w-xl mb-1 text-2xl line-clamp-1" in:fade={{ duration: 100 }}>
-						{greeting}
-					</h2>
-				{:else}
-					<div class="flex flex-row justify-center gap-2.5 @sm:gap-3 w-fit px-5 max-w-xl">
-						<div class="flex shrink-0 justify-center">
-							<div class="flex -space-x-4 mb-0.5" in:fade={{ duration: 100 }}>
-								{#each models as model, modelIdx}
-									<Tooltip
-										content={(models[modelIdx]?.info?.meta?.tags ?? [])
-											.map((tag) => tag.name.toUpperCase())
-											.join(', ')}
-										placement="top"
-									>
-										<button
-											aria-hidden={models.length <= 1}
-											tabindex={models.length > 1 ? 0 : -1}
-											aria-label={$i18n.t('Get information on {{name}} in the UI', {
-												name: models[modelIdx]?.name
-											})}
-											on:click={() => {
-												selectedModelIdx = modelIdx;
-											}}
-										>
-											<img
-												src={`${WEBUI_API_BASE_URL}/models/model/profile/image?id=${model?.id}&lang=${$i18n.language}&v=${model?.info?.updated_at}`}
-												class=" size-9 @sm:size-10 rounded-[25%]"
-												aria-hidden="true"
-												draggable="false"
-												on:error={(e) => {
-													// LICENSE covers this Open WebUI fallback logo.
-													// Do not alter, remove, obscure, or replace it except as LICENSE permits:
-													// https://docs.openwebui.com/license.
-													if (!e.currentTarget.src.endsWith('/favicon.png'))
-														e.currentTarget.src = '/favicon.png';
-												}}
-											/>
-										</button>
-									</Tooltip>
-								{/each}
-							</div>
-						</div>
-
-						<h2
-							class=" text-2xl @sm:text-2xl line-clamp-1 flex items-center"
-							in:fade={{ duration: 100 }}
-						>
-							{#if selectedModelName}
-								<Tooltip
-									as="span"
-									content={selectedModelName}
-									placement="top"
-									className=" flex items-center "
-								>
-									<span class="line-clamp-1">
-										{selectedModelName}
-									</span>
-								</Tooltip>
-							{:else}
-								{$i18n.t('Hello, {{name}}', { name: $user?.name })}
-							{/if}
-						</h2>
-					</div>
-				{/if}
+				<h2
+    class="px-5 max-w-2xl mb-1 text-2xl md:text-3xl font-medium text-center text-white"
+>
+    Ready to Create Something New?
+</h2>
 
 				<div class="flex mt-1 mb-2">
 					<div in:fade={{ duration: 100, delay: 50 }}>
