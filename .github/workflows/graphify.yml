@@ -1,5 +1,4 @@
-
-name: Build Graphify WebUI
+name: Build Graphify
 
 on:
   push:
@@ -33,10 +32,6 @@ jobs:
         uses: docker/build-push-action@v6
         with:
           context: .
-          push: true
           platforms: linux/amd64
-          build-args: |
-            USE_SLIM=true
-            BUILD_HASH=${{ github.sha }}
-            BUILD_CHANNEL=graphify
+          push: true
           tags: ghcr.io/fares978/graphify-custom:latest
