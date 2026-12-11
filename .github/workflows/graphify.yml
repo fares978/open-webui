@@ -39,4 +39,4 @@ jobs:
             USE_SLIM=true
             BUILD_HASH=${{ github.sha }}
             BUILD_CHANNEL=graphify
-          tags: ghcr.io/fares978/graphify-webui:latest
+          tags: ghcr.io/fares978/graphify-custom:latest
