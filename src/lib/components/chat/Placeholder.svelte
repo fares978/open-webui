@@ -275,6 +275,16 @@
 			class="w-full shrink-0 text-3xl text-base-800 dark:text-base-100 text-center flex items-center gap-4"
 		>
 			<div class="w-full flex flex-col justify-center items-center">
+            <div
+    class="relative mb-6 h-20 w-20 rounded-full
+    bg-[radial-gradient(circle_at_35%_25%,#f5d0fe_0%,#c084fc_22%,#7c3aed_52%,#1e1b4b_78%,#080611_100%)]
+    shadow-[0_0_35px_rgba(168,85,247,0.55)]"
+>
+    <div
+        class="absolute left-4 top-3 h-5 w-8 rotate-[-35deg]
+        rounded-full bg-white/50 blur-md"
+    ></div>
+</div>
 				{#if showGreeting}
 					<h2 class="px-5 max-w-xl mb-1 text-2xl line-clamp-1" in:fade={{ duration: 100 }}>
 						{greeting}
