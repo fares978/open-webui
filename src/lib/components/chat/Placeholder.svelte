@@ -291,6 +291,31 @@
     Ready to Create Something New?
 </h2>
 
+<div class="flex flex-wrap justify-center gap-3 mt-7 mb-5 px-3">
+	<button
+		type="button"
+		on:click={() => (prompt = 'Help me create an image')}
+		class="rounded-full border border-purple-500/40 bg-black/70 px-5 py-2.5 text-sm text-white hover:bg-purple-900/40 hover:border-purple-400 transition"
+	>
+		✦ Create Image
+	</button>
+
+	<button
+		type="button"
+		on:click={() => (prompt = 'Help me brainstorm some creative ideas')}
+		class="rounded-full border border-purple-500/40 bg-black/70 px-5 py-2.5 text-sm text-white hover:bg-purple-900/40 hover:border-purple-400 transition"
+	>
+		✧ Brainstorm
+	</button>
+
+	<button
+		type="button"
+		on:click={() => (prompt = 'Help me create a detailed plan')}
+		class="rounded-full border border-purple-500/40 bg-black/70 px-5 py-2.5 text-sm text-white hover:bg-purple-900/40 hover:border-purple-400 transition"
+	>
+		▤ Make a Plan
+	</button>
+</div>
 				<div class="flex mt-1 mb-2">
 					<div in:fade={{ duration: 100, delay: 50 }}>
 						{#if selectedModelDescription}
